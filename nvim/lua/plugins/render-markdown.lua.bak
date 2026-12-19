@@ -19,7 +19,7 @@ return {
         --     enabled = false,
         -- },
         code = {
-            -- enabled = false,
+            enabled = false,
 
             sign = false,
             language_icon = true,

@@ -1,28 +1,40 @@
+font-family = Hurmit Nerd Font Mono
+font-size = 16
+# adjust-cell-height = 5%
+adjust-cell-width = -10%
+
+# font-family = JetbrainsMonoNL Nerd Font Mono
+# font-size = 16
+# adjust-cell-height = 5%
+# font-size = 20
+# adjust-cell-height = 3%
+
 # font-family = IBM Plex Mono
 # font-size = 15
 
 # font-family = GeistMono Nerd Font Mono
-# font-size = 17
-# adjust-cell-height = 5%
+# font-size = 14
+# adjust-cell-height = 8%
 # adjust-cell-width = -15%
 
-font-family = NotoSansM Nerd Font Mono
-font-size = 14
-# adjust-cell-height = 5%
-# adjust-cell-width = -10%
+# font-family = NotoSansM Nerd Font Mono
+# font-size = 19
+# adjust-cell-height = 8%
 
 # font-family = CaskaydiaMono Nerd Font
 # font-size = 15
 # adjust-cell-height = -10%
 
 # font-family = Agave Nerd Font Mono
-# font-size = 22
-
-# font-family = M+1Code Nerd Font Mono
-# font-size = 15
+# font-size = 20
+# font-size = 25
 # adjust-cell-height = 20%
 
-# Fonts not that interested.
+# font-family = M+1Code Nerd Font Mono
+# font-size = 18
+# adjust-cell-height = 10%
+# adjust-cell-width = 10%
+
 # font-family = Monaco
 # font-size = 14
 
@@ -30,18 +42,12 @@ font-size = 14
 # font-size = 24
 # adjust-cell-width = -10%
 
-# font-family = EnvyCodeR Nerd Font Mono
-# font-size = 16
-
 # font-family = OperatorMono Nerd Font
-# font-size = 15
+# font-size = 18
+# adjust-cell-height = 3%
 
-# font-family = JetbrainsMono Nerd Font Mono
-# font-size = 14
-# adjust-cell-height = 20%
-
-# font-family = UbuntuMono Nerd Font Mono
-# font-size = 28
+# font-family = UbuntuMono Nerd Font
+# font-size = 20
 
 # font-family = Iosevka Nerd Font Mono
 

@@ -1,5 +1,5 @@
 local fg_color = "#222222"
-local bg_color = "white"
+local bg_color = "#f9f9f9"
 
 vim.api.nvim_create_autocmd("ColorScheme", {
     pattern = "*",
@@ -48,7 +48,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
         vim.api.nvim_set_hl(0, "Visual", { fg = bg_color, bg = str_color })
 
         -- Cursor
-        local cursor_color = "#ededed"
+        local cursor_color = "#e3e3e3"
         vim.api.nvim_set_hl(0, "CursorInsert", { bg = fg_color, fg = fg_color })
         vim.api.nvim_set_hl(0, "CursorLine", { bg = cursor_color })
 

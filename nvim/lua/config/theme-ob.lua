@@ -27,7 +27,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
             vim.api.nvim_set_hl(0, group, { fg = fg_color })
         end
 
-        local comment_color = "#676767"
+        local comment_color = "teal"
         vim.api.nvim_set_hl(0, "Comment", { fg = comment_color, italic = false, bold = false })
 
         local str_color = "#539a5c"
@@ -62,7 +62,7 @@ vim.api.nvim_create_autocmd("ColorScheme", {
         vim.api.nvim_set_hl(0, "NormalFloat", { fg = fg_color, bg = bg_color })
 
         -- Indent
-        vim.cmd.highlight("IndentLine guifg=" .. comment_color)
-        vim.cmd.highlight("IndentLineCurrent guifg=" .. key_color)
+        vim.cmd.highlight("IndentLine guifg=" .. "gray")
+        vim.cmd.highlight("IndentLineCurrent guifg=" .. func_color)
     end,
 })

@@ -80,16 +80,15 @@ return {
             require("bufferline").setup({
                 options = {
                     mode = "buffers",
-                    diagnostics = "nvim_lsp",
-                    diagnostics_indicator = function(count, level)
-                        -- local icon = level:match("error") and "err" or "war"
-                        -- return "" .. icon .. count
-                        return "" .. count
-                    end,
-                    show_buffer_close_icons = true,
-                    show_close_icon = true,
+                    diagnostics = false,
+                    show_close_icon = false,
+                    show_buffer_icons = false,
+                    show_buffer_close_icons = false,
+                    indicator = {
+                        style = "none",
+                    },
                     separator_style = "thin",
-                    buffer_close_icon = "󰅖",
+                    always_show_bufferline = true,
                 },
             })
             vim.keymap.set("n", "<Tab>", "<cmd>BufferLineCycleNext<CR>", { desc = "next buffer" })
