@@ -1,12 +1,15 @@
 return {
-    -- mini
     {
-        "nvim-mini/mini.nvim",
-        version = false,
-        lazy = true,
+        "nvim-tree/nvim-web-devicons",
+        event = { "VeryLazy" },
+        dependencies = {
+            -- "Allianaab2m/nvim-material-icon-v3",
+            "DaikyXendo/nvim-material-icon",
+        },
         config = function()
-            require("mini.icons").setup({})
-            require("mini.icons").mock_nvim_web_devicons()
+            -- require("nvim-web-devicons").setup({
+            --     override = require("nvim-material-icon").get_icons(),
+            -- })
         end,
     },
 
@@ -14,8 +17,7 @@ return {
     {
         "nvim-tree/nvim-tree.lua",
         dependencies = {
-            -- "nvim-tree/nvim-web-devicons",
-            "nvim-mini/mini.nvim",
+            "nvim-web-devicons",
             "christoomey/vim-tmux-navigator",
         },
         cmd = { "NvimTreeToggle", "NvimTreeFocus" },
@@ -49,7 +51,7 @@ return {
         },
         config = function(_, opts)
             require("nvim-tree").setup(opts)
-            local nvim_tree_dir_color = "#000000"
+            -- local nvim_tree_dir_color = "#000000"
             -- local nvim_tree_dir_color = "#cccccc"
 
             local function set_folder_hl()
@@ -72,8 +74,7 @@ return {
         "akinsho/bufferline.nvim",
         version = "*",
         dependencies = {
-            "nvim-tree/nvim-web-devicons",
-            "nvim-mini/mini.nvim",
+            "nvim-web-devicons",
         },
         event = "BufAdd",
         config = function()
@@ -82,7 +83,7 @@ return {
                     mode = "buffers",
                     diagnostics = false,
                     show_close_icon = false,
-                    show_buffer_icons = false,
+                    show_buffer_icons = true,
                     show_buffer_close_icons = false,
                     indicator = {
                         style = "none",

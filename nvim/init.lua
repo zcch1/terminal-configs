@@ -2,33 +2,28 @@ require("config.options")
 require("config.lazy")
 
 -- require("config.theme-lob")
-require("config.theme-light")
+-- require("config.theme-light")
 -- require("config.theme-dark")
--- require("config.theme-ob")
+require("config.theme-ob")
 -- require("config.theme-dark-gruvbox")
 -- require("config.theme-dark-github")
 -- require("config.theme-dark-onedark")
 -- require("config.theme-dark-aurora")
 -- require("config.theme-dark-xcode")
 -- require("config.theme-dark-codesandbox")
+vim.cmd("colorscheme quiet")
 
 -- Built-ins
 -- vim.cmd("colorscheme slate")
 -- vim.cmd("colorscheme habamax")
-vim.cmd("colorscheme quiet")
 -- vim.cmd("colorscheme lunaperche")
 -- vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
 
 -- Plugins
 -- vim.cmd("colorscheme gruvbox")
 -- vim.cmd("colorscheme kanagawa")
--- vim.cmd("colorscheme onedark")
--- vim.cmd("colorscheme nordic")
--- vim.cmd("colorscheme github_dark")
--- vim.cmd("colorscheme catppuccin")
--- vim.cmd("colorscheme vscode")
--- vim.cmd("colorscheme terafox")
 -- vim.cmd("colorscheme monokai-pro")
+-- vim.cmd("colorscheme vscode")
 
 -- Set comment to italic and be default color
 -- local function mod_hl(group, attrs)

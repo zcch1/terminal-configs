@@ -26,18 +26,18 @@ vim.api.nvim_create_autocmd("ColorScheme", {
             vim.api.nvim_set_hl(0, group, { fg = fg_color })
         end
 
-        local comment_color = "#555555"
+        local comment_color = "teal"
         -- local comment_color = "gray"
         vim.api.nvim_set_hl(0, "Comment", { fg = comment_color, italic = false, bold = false })
 
         local str_color = "green"
         vim.api.nvim_set_hl(0, "String", { fg = str_color })
 
-        local func_color = "teal"
+        local func_color = "purple"
         vim.api.nvim_set_hl(0, "Function", { fg = func_color })
         vim.api.nvim_set_hl(0, "@constructor", { fg = func_color })
 
-        local key_color = "purple"
+        local key_color = "maroon"
         vim.api.nvim_set_hl(0, "Keyword", { fg = key_color })
         vim.api.nvim_set_hl(0, "PreProc", { fg = key_color })
 
@@ -50,18 +50,16 @@ vim.api.nvim_create_autocmd("ColorScheme", {
         vim.api.nvim_set_hl(0, "Visual", { fg = bg_color, bg = str_color })
 
         -- Cursor
-        vim.api.nvim_set_hl(0, "CursorInsert", { bg = fg_color, fg = fg_color })
-        -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "#232323" })
-        -- vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "white", fg = "white" })
-        vim.api.nvim_set_hl(0, "CursorLine", { bg = "NONE", underline = true, sp = "#4a4a4a" })
-        vim.api.nvim_set_hl(0, "CursorLineNr", { bg = "NONE" })
+        local cursur_line_color = "#3a3a3a"
+        vim.api.nvim_set_hl(0, "CursorLine", { bg = cursur_line_color })
+        vim.api.nvim_set_hl(0, "CursorLineNr", { bg = cursur_line_color })
 
         -- UI
         vim.api.nvim_set_hl(0, "Normal", { fg = fg_color, bg = bg_color })
         vim.api.nvim_set_hl(0, "NormalFloat", { fg = fg_color, bg = bg_color })
 
         -- Indent
-        vim.cmd.highlight("IndentLine guifg=" .. comment_color)
+        vim.cmd.highlight("IndentLine guifg=" .. "gray")
         vim.cmd.highlight("IndentLineCurrent guifg=" .. key_color)
     end,
 })
